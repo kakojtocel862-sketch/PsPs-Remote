@@ -1,0 +1,5 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- кнопка Play в безопасной зоне адаптивной иконки -->
+    <path android:fillColor="#FFFFFF" android:pathData="M42,32 L42,76 Q42,80 46,78 L76,56 Q79,54 76,52 L46,30 Q42,28 42,32 Z" />
+</vector>
